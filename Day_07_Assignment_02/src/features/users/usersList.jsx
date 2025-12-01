@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { fetchUsers } from './usersSlice';
 
@@ -18,10 +18,11 @@ const UsersList = () => {
 
   return (
     <>
+    <div className="contain">
       <h1>Users Fetched By API using React-Redux</h1>
-    <div style={{ padding: '1rem' }}>
-
       <button onClick={handleReload}>Reload Users</button>
+    <div className='container'>
+
 
       <h3>Total Users: {list.length}</h3>
 
@@ -29,14 +30,17 @@ const UsersList = () => {
       {status === 'failed' && <p style={{ color: 'red' }}>Error: {error}</p>}
 
       {status === 'succeeded' && (
-        <ul>
+        <div className='box'>
+        <ol>
           {list.map((user) => (
             <li key={user.id}>
               <strong>{user.name}</strong> – {user.email}
             </li>
           ))}
-        </ul>
+        </ol>
+        </div>
       )}
+    </div>
     </div>
     </>
   );

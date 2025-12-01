@@ -4,8 +4,8 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color: rgba(13, 2, 2, 0.87);
+  background-color: #ffb9b9;
 }
 
 
@@ -19,6 +19,10 @@ body {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+  box-shadow: 9px -9px 17px 8px #763c3c;
+  border-radius: 50%;
+  padding: 30px;
+  text-decoration:underline;
 }
 
 button {
@@ -53,32 +57,38 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
-div{
+div .container{
   display:flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  
+  border: 2px solid #646cff;
+  margin: 5px;
+  padding:10px;
+  border-radius: 15px;
+  background-color: rgb(1, 58, 58);
+  color: #f9f9f9;
+  box-shadow: 9px -9px 17px 8px #ff0808;
 }
+
+
 div .box{
- 
+  display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   border-radius: 10px;
+  border: #f9f9f9 solid 2px;
+  margin: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  color: #f9f9f9;
 }
-div .box1{
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  flex-direction: row;
-}
-div .box2{
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-end;
-  flex-direction: row;
-}
+
 input{
-  margin-top: 15px;
+  margin: 15px;
+  background-color: rgb(119, 5, 6);
+  border-radius: 10px;
+  border: 2px solid green;
+  padding: 5px;
 }

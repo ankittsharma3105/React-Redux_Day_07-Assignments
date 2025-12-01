@@ -4,15 +4,10 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color: rgba(5, 8, 35, 0.87);
+  background-color: #cce0ff;
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
-
 a {
   font-weight: 500;
   color: #646cff;
@@ -23,16 +18,23 @@ a:hover {
 }
 
 body {
-  margin: 0;
+  margin: 5px;
   display: flex;
   place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  width: 95vw;
+  height: 90vh;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
 }
 
 h1 {
-  font-size: 3.2em;
+  font-size: 2em;
   line-height: 1.1;
+  box-shadow: 9px -9px 17px 8px #235461;
+  border-radius: 50%;
+  padding: 40px;
+  text-decoration:underline;
 }
 
 button {
@@ -42,12 +44,13 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #1a6771;
   cursor: pointer;
   transition: border-color 0.25s;
+  margin: 20px;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #090c44;
 }
 button:focus,
 button:focus-visible {
@@ -65,4 +68,51 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+div .container{
+   display:flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border: 2px solid #646cff;
+  margin: 5px;
+  padding:10px;
+  border-radius: 15px;
+  background-color: rgb(1, 58, 58);
+  color: #f9f9f9;
+   box-shadow: 9px -9px 17px 8px #23585e;
+  
+}
+div .box{
+  display:flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border: 2px solid #646cff;
+  margin: 15px;
+  padding:10px;
+  border-radius: 15px;
+  background-color: rgb(9, 78, 78);
+  color: #f9f9f9;
+}
+div .contain{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+}
+
+
+ol{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+ol li{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  background-color: #213547;
+  margin:5px;
+  padding: 20px;
+  border-radius: 10px;
 }
