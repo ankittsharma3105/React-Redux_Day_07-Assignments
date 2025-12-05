@@ -13,7 +13,7 @@ export function Counter() {
     return (
         <>
             <div className='container'>
-                <h3>The Count is: {count}</h3>
+                <h3>The Count is: ({count})</h3>
                 <div>
                     <div className='box'>
                         <input type="number" placeholder='Enter the Number' value={Decrement} onChange={(e) => setDecrement(e.target.value)} />
